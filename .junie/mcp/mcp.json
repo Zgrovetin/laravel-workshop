@@ -1,0 +1,20 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "D:\\php8\\php.exe",
+            "args": [
+                "D:\\laravel\\laravel-workshop\\artisan",
+                "boost:mcp"
+            ]
+        },
+        "herd": {
+            "command": "D:\\php8\\php.exe",
+            "args": [
+                "C:/Users/User/.config/herd/bin/herd-mcp.phar"
+            ],
+            "env": {
+                "SITE_PATH": "D:\\laravel\\laravel-workshop"
+            }
+        }
+    }
+}
