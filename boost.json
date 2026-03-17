@@ -3,9 +3,8 @@
         "claude_code"
     ],
     "editors": [
-        "phpstorm",
+        "claude_code",
         "vscode"
     ],
-    "guidelines": [],
-    "herd_mcp": true
+    "guidelines": []
 }
